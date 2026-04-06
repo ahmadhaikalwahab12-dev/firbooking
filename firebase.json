@@ -1,0 +1,25 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "firbooking-d8930",
+          "appId": "1:635345828260:android:dab9ce10b95e8cd61ca931",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "firbooking-d8930",
+          "configurations": {
+            "android": "1:635345828260:android:dab9ce10b95e8cd61ca931",
+            "ios": "1:635345828260:ios:e6d55258c663aaa51ca931",
+            "macos": "1:635345828260:ios:e6d55258c663aaa51ca931",
+            "web": "1:635345828260:web:b39496cfc70a3bff1ca931",
+            "windows": "1:635345828260:web:96d453028ee4da651ca931"
+          }
+        }
+      }
+    }
+  }
+}

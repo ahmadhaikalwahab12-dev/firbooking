@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "635345828260",
+    "project_id": "firbooking-d8930",
+    "storage_bucket": "firbooking-d8930.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:635345828260:android:dab9ce10b95e8cd61ca931",
+        "android_client_info": {
+          "package_name": "com.example.fir_booking"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "635345828260-81hql2nv1jancv933ogv5fe6u1jnsqlf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fir_booking",
+            "certificate_hash": "ee4428cc6f749124421c28d788e8b56eea163d8d"
+          }
+        },
+        {
+          "client_id": "635345828260-6chkq5ofmteg21cgnvh4d2jsnnujmd5a.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBX7B6WSbzbToc7RB5Myc9IEVpjbp5vFUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "635345828260-6chkq5ofmteg21cgnvh4d2jsnnujmd5a.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "635345828260-88imb17ihelfsi6bep0m1sc76mhnnthg.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.firBooking"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
